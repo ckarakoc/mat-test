@@ -6,6 +6,7 @@ import { TableTestComponent } from './components/table-test/table-test.component
 import { TreeTestComponent } from './components/tree-test/tree-test.component';
 import { AddressFormTestComponent } from './components/address-form-test/address-form-test.component';
 import { MatTest } from './components/mat-test/mat-test';
+import { FormFieldCustomControlExample } from './components/custom-form-field/custom-form-field';
 
 export const routes: Routes = [
   { path: '', component: MatTest, pathMatch: 'full' },
@@ -14,5 +15,6 @@ export const routes: Routes = [
   { path: 'drag-drop', component: DragDropTestComponent },
   { path: 'navigation', component: NavigationTestComponent },
   { path: 'table', component: TableTestComponent },
-  { path: 'tree', component: TreeTestComponent }
+  { path: 'tree', component: TreeTestComponent },
+  { path: 'custom-form-field', component: FormFieldCustomControlExample },
 ];
